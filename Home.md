@@ -61,6 +61,8 @@ To implement our ray tracer, we used the following sources:
 - Triangles: We used the plane intersection method, adapted to check if the intersectionpoint is between
   the three points. Source of formula: http://geomalgorithms.com/a06-_intersect-2.html
 - Anti-Aliasing: Used the concept explained in: https://www.codeproject.com/Articles/19981/Simple-Ray-Tracing-in-C-Part-IV-Anti-Aliasing
+
+You can move around in 3D space by WASD and aiming the mouse, however, due to the framerate, it is very slow.
   
 
 Still some weird stuff remains:
